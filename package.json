@@ -1,0 +1,11 @@
+{
+  "dependencies": {
+    "jsdom": "^26.1.0"
+  },
+  "name": "querymind",
+  "private": true,
+  "scripts": {
+    "test": "node tests/evaluate.cjs && node tests/evaluate.cjs --fresh && node tests/ui.cjs",
+    "llm": "node tests/live.cjs"
+  }
+}

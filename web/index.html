@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QueryMind · Retail analytics</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><div class="brand"><svg width="35" height="35" viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="11" fill="#0c574e"/><path d="M10 21v-5m7 8V10m7 10v-7" stroke="#beffb7" stroke-width="4" stroke-linecap="round"/><path d="m23 24 4 4" stroke="white" stroke-width="3" stroke-linecap="round"/></svg>QueryMind</div>
+<nav><button id="help">How it works</button><button id="import" class="dark">Import CSV</button></nav></header>
+<main>
+<aside><div class="eyebrow">Workspace</div>
+<div class="data"><b id="dataset">Demo store</b><span id="range">Preparing SQLite…</span><div id="sample">Synthetic data · INR</div></div>
+<details><summary>Tables &amp; filters</summary><p>Orders → Products<br>Each row represents one order of a single product. Values are order totals in INR.</p><div id="schema"></div></details>
+<button id="reset">Reload demo</button>
+<div class="row section"><div class="eyebrow">Recent questions</div><button id="clear">Clear</button></div><div id="history"></div>
+</aside>
+<article>
+<div class="row"><h1>Ask your data</h1><select id="mode" aria-label="Planning mode"><option value="offline">Offline ML</option></select></div>
+<form id="ask"><input id="q" aria-label="Analytics question" placeholder="Ask about sales, orders or profit…" maxlength="240" value="Top 5 products by revenue last month" required><button class="dark" id="submit">Run query</button></form>
+<div class="chips"><button>Monthly revenue</button><button>Profit by region</button><button>Orders by channel</button><button id="build">Query builder</button></div>
+<p class="hint" id="context">Dates are relative to the latest order in your data.</p>
+<div id="message" role="status" hidden></div>
+<section id="output" hidden>
+<div class="row"><div><div class="eyebrow" id="overline"></div><h2 id="title"></h2></div><div class="tabs"><button id="graph" aria-pressed="true">Chart</button><button id="table" aria-pressed="false">Table</button><button id="sql" aria-pressed="false">SQL</button></div></div>
+<p id="insight"></p><div id="panel"></div>
+<div class="row foot"><span id="timing"></span><button id="export">Export CSV</button></div>
+</section>
+<details class="trace" id="trace"><summary>How this answer was calculated</summary><div id="steps"></div></details>
+<footer>In-memory SQLite · Results limited to 100 groups · No saved sessions</footer>
+</article>
+</main>
+<dialog id="dialog"><div class="row"><h2 id="heading"></h2><button id="close" aria-label="Close dialog">Close</button></div><div id="body"></div></dialog>
+<script src="sql-asm.js"></script><script src="data.js"></script><script src="model.js"></script><script src="engine.js"></script><script src="app.js"></script></body></html>

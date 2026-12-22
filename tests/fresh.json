@@ -1,0 +1,22 @@
+[
+ ["Show the top 4 products by net sales in July 2025","revenue","product","2025-07",{},4],
+ ["Which channel had the highest profit margin in East?","margin","channel","all",{"region":"East"},1],
+ ["How many unique customers did we have in North in November?","customers","none","2025-11",{"region":"North"}],
+ ["Show gross profit for Travel by region","profit","region","all",{"category":"Travel"}],
+ ["Which three items generated the most revenue?","revenue","product","all",{},3],
+ ["Average order value per channel for August","aov","channel","2025-08"],
+ ["Compare orders across regions in February","orders","region","2025-02"],
+ ["Give me a monthly breakdown of units sold","units","month"],
+ ["How much money did we make in the South?","revenue","none","all",{"region":"South"}],
+ ["Top 2 categories by quantity sold for Store","units","category","all",{"channel":"Store"},2],
+ ["Show total transactions this month for App","orders","none","2025-12",{"channel":"App"}],
+ ["How many units of Power bank did we sell?","units","none","all",{"product":"Power bank"}],
+ ["West mein kitne orders aaye?","orders","none","all",{"region":"West"}],
+ ["Rank regions by customer count","customers","region"],
+ ["What was our total sales amount last month for Web?","revenue","none","2025-11",{"channel":"Web"}],
+ ["Bottom 3 products by profit margin in Home","margin","product","all",{"category":"Home"},3,"asc"],
+ ["Show me the average ticket size by category","aov","category"],
+ ["Display the five biggest regions by turnover","revenue","region","all",{},5],
+ ["Monthly profit for Office in East","profit","month","all",{"category":"Office","region":"East"}],
+ ["How many orders did we receive in September 2025?","orders","none","2025-09"]
+]

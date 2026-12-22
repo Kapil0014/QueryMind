@@ -1,0 +1,31 @@
+{
+  "mode": "offline",
+  "questions": 40,
+  "unsupported": 20,
+  "runs": [
+    {
+      "seed": 17,
+      "correct": 40,
+      "misses": [],
+      "rejected": 20,
+      "falseAccepts": []
+    },
+    {
+      "seed": 38,
+      "correct": 40,
+      "misses": [],
+      "rejected": 20,
+      "falseAccepts": []
+    },
+    {
+      "seed": 94,
+      "correct": 40,
+      "misses": [],
+      "rejected": 20,
+      "falseAccepts": []
+    }
+  ],
+  "p50_ms": 4.529982000000018,
+  "p95_ms": 28.92069700000002,
+  "node": "v24.24.0"
+}

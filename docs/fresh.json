@@ -1,0 +1,94 @@
+{
+  "mode": "offline",
+  "questions": 20,
+  "unsupported": 20,
+  "runs": [
+    {
+      "seed": 17,
+      "correct": 15,
+      "misses": [
+        {
+          "question": "Which three items generated the most revenue?",
+          "issue": "Choose one metric per question."
+        },
+        {
+          "question": "Give me a monthly breakdown of units sold",
+          "issue": "I could not map “breakdown”. Check available filters or use the query builder."
+        },
+        {
+          "question": "How much money did we make in the South?",
+          "issue": "I could not map “make”. Check available filters or use the query builder."
+        },
+        {
+          "question": "Display the five biggest regions by turnover",
+          "issue": "I could not map “display”. Check available filters or use the query builder."
+        },
+        {
+          "question": "How many orders did we receive in September 2025?",
+          "issue": "I could not map “receive”. Check available filters or use the query builder."
+        }
+      ],
+      "rejected": 20,
+      "falseAccepts": []
+    },
+    {
+      "seed": 38,
+      "correct": 15,
+      "misses": [
+        {
+          "question": "Which three items generated the most revenue?",
+          "issue": "Choose one metric per question."
+        },
+        {
+          "question": "Give me a monthly breakdown of units sold",
+          "issue": "I could not map “breakdown”. Check available filters or use the query builder."
+        },
+        {
+          "question": "How much money did we make in the South?",
+          "issue": "I could not map “make”. Check available filters or use the query builder."
+        },
+        {
+          "question": "Display the five biggest regions by turnover",
+          "issue": "I could not map “display”. Check available filters or use the query builder."
+        },
+        {
+          "question": "How many orders did we receive in September 2025?",
+          "issue": "I could not map “receive”. Check available filters or use the query builder."
+        }
+      ],
+      "rejected": 20,
+      "falseAccepts": []
+    },
+    {
+      "seed": 94,
+      "correct": 15,
+      "misses": [
+        {
+          "question": "Which three items generated the most revenue?",
+          "issue": "Choose one metric per question."
+        },
+        {
+          "question": "Give me a monthly breakdown of units sold",
+          "issue": "I could not map “breakdown”. Check available filters or use the query builder."
+        },
+        {
+          "question": "How much money did we make in the South?",
+          "issue": "I could not map “make”. Check available filters or use the query builder."
+        },
+        {
+          "question": "Display the five biggest regions by turnover",
+          "issue": "I could not map “display”. Check available filters or use the query builder."
+        },
+        {
+          "question": "How many orders did we receive in September 2025?",
+          "issue": "I could not map “receive”. Check available filters or use the query builder."
+        }
+      ],
+      "rejected": 20,
+      "falseAccepts": []
+    }
+  ],
+  "p50_ms": 2.7228880000000117,
+  "p95_ms": 20.460869000000002,
+  "node": "v24.24.0"
+}
